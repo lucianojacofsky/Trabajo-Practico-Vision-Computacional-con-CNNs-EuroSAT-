@@ -1,0 +1,1 @@
+# Trabajo-Practico-Visi-n-Computacional-con-CNNs-EuroSAT-
